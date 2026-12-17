@@ -5,4 +5,4 @@ make
 (that's all)
 
 
-Change main.c #defines to change what you want to run on.
+## Make sure to change main.c #defines to change what you want to run on.
