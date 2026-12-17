@@ -1,6 +1,7 @@
 # Run
 ```sh
 make
+./run
 ```
 (that's all)
 
