@@ -1,2 +1,5 @@
-# deep-dark
-Extreme Deep Dark Optimized Searcher 
+# Run
+```sh
+make
+```
+(that's all)
